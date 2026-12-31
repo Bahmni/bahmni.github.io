@@ -18,16 +18,16 @@
           <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
         </span>
         <ul class="dropdown">
-          <li><a href="https://www.bahmni.org/feature-list">Feature list</a></li>
-          <li><a href="https://www.bahmni.org/registration">Registration</a></li>
-          <li><a href="https://www.bahmni.org/clinical-services">Clinical services</a></li>
-          <li><a href="https://www.bahmni.org/laboratory">Laboratory</a></li>
-          <li><a href="https://www.bahmni.org/inpatient-management">Inpatient management</a></li>
-          <li><a href="https://www.bahmni.org/stock-management">Stock management</a></li>
-          <li><a href="https://www.bahmni.org/billing-and-accounting">Billing &amp; accounting</a></li>
-          <li><a href="https://www.bahmni.org/reporting">Reporting</a></li>
-          <li><a href="https://www.bahmni.org/pacs-integration">PACS integration</a></li>
-          <li><a href="https://www.bahmni.org/snomed-ct-support">SNOMED CT support</a></li>
+          <li><a href="{{ '/feature-list/' | relative_url }}">Feature list</a></li>
+          <li><a href="{{ '/registration/' | relative_url }}">Registration</a></li>
+          <li><a href="{{ '/clinical-services/' | relative_url }}">Clinical services</a></li>
+          <li><a href="{{ '/laboratory/' | relative_url }}">Laboratory</a></li>
+          <li><a href="{{ '/inpatient-management/' | relative_url }}">Inpatient management</a></li>
+          <li><a href="{{ '/stock-management/' | relative_url }}">Stock management</a></li>
+          <li><a href="{{ '/billing-and-accounting/' | relative_url }}">Billing &amp; accounting</a></li>
+          <li><a href="{{ '/reporting/' | relative_url }}">Reporting</a></li>
+          <li><a href="{{ '/pacs-integration/' | relative_url }}">PACS integration</a></li>
+          <li><a href="{{ '/snomed-ct-support/' | relative_url }}">SNOMED CT support</a></li>
         </ul>
       </li>
 
@@ -37,10 +37,14 @@
           <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
         </span>
         <ul class="dropdown">
-          <li><a href="https://www.bahmni.org/install">Install</a></li>
-          <li><a href="https://www.bahmni.org/demo">Online demo</a></li>
-          <li><a href="https://www.bahmni.org/screenshots">Screenshots</a></li>
-          <li><a href="https://bahmni.atlassian.net/wiki/spaces/BAH/overview">Documentation</a></li>
+          {%- comment -%}
+            Docs live on the Atlassian wiki, not in this repo, so this one
+            intentionally leaves the site.
+          {%- endcomment %}
+          <li><a href="{{ '/install/' | relative_url }}">Install</a></li>
+          <li><a href="{{ '/demo/' | relative_url }}">Online demo</a></li>
+          <li><a href="{{ '/screenshots/' | relative_url }}">Screenshots</a></li>
+          <li><a href="{{ '/documentation/' | relative_url }}">Documentation</a></li>
         </ul>
       </li>
 
@@ -50,25 +54,25 @@
           <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
         </span>
         <ul class="dropdown">
-          <li><a href="https://www.bahmni.org/bahmni-coalition">Bahmni Coalition</a></li>
-          <li><a href="https://www.bahmni.org/implementations">Implementations</a></li>
-          <li><a href="https://www.bahmni.org/partners">Implementation partners</a></li>
-          <li><a href="https://www.bahmni.org/license">License</a></li>
-          <li><a href="{{ '/content/faq.html' | relative_url }}">FAQ</a></li>
-          <li><a href="https://www.bahmni.org/donate">Donate</a></li>
+          <li><a href="{{ '/bahmni-coalition/' | relative_url }}">Bahmni Coalition</a></li>
+          <li><a href="{{ '/implementations/' | relative_url }}">Implementations</a></li>
+          <li><a href="{{ '/partners/' | relative_url }}">Implementation partners</a></li>
+          <li><a href="{{ '/license/' | relative_url }}">License</a></li>
+          <li><a href="{{ '/faq/' | relative_url }}">FAQ</a></li>
+          <li><a href="{{ '/donate/' | relative_url }}">Donate</a></li>
         </ul>
       </li>
 
-      <li><a href="https://www.bahmni.org/community">Community</a></li>
-      <li><a href="https://www.bahmni.org/contact-us">Contact</a></li>
+      <li><a href="{{ '/community/' | relative_url }}">Community</a></li>
+      <li><a href="{{ '/contact-us/' | relative_url }}">Contact</a></li>
     </ul>
 
     <div class="nav-actions">
-      <a class="btn btn-ghost" href="https://github.com/bahmni">
+      <a class="btn btn-ghost" href="https://github.com/bahmni" rel="noopener">
         GitHub
         <svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
       </a>
-      <a class="btn btn-primary" href="https://www.bahmni.org/demo">Try the demo</a>
+      <a class="btn btn-primary" href="{{ '/demo/' | relative_url }}">Try the demo</a>
     </div>
   </div>
 </header>
