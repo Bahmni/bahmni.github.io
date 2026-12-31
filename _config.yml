@@ -1,0 +1,34 @@
+title: Bahmni
+description: >-
+  Bahmni is an award-winning, free and open source EMR and hospital system
+  (HMIS) designed for low-resource environments, clinics, NGOs and governments.
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+# New pages get the shared shell without repeating front matter.
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: page
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - params.json
+  - resources
+  # Build output is committed to this repo from an old local build. Publishing
+  # it would duplicate the whole site under /_site/.
+  - _site
+  - .preview
+  - .jekyll-cache
+
+# Jekyll skips dot-directories, which silently dropped the Android
+# Digital Asset Links file this repo ships.
+include:
+  - .well-known

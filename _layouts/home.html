@@ -1,23 +1,44 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="chrome=1">
-    <title>Bahmni - Open Source HMIS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
-    <link rel="stylesheet" href="/stylesheets/styles.css">
-    <link rel="stylesheet" href="/stylesheets/pygment_trac.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
-    <!--[if lt IE 9]>
-    <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-    <![endif]-->
+    <title>{% if page.title %}{{ page.title }} — Bahmni{% else %}Bahmni — Open Source EMR &amp; Hospital System{% endif %}</title>
+    <meta name="description" content="{% if page.description %}{{ page.description }}{% else %}Bahmni is an award-winning, free and open source EMR and hospital system (HMIS) designed for low-resource environments, clinics, NGOs and governments.{% endif %}">
+
+    <meta property="og:site_name" content="Bahmni">
+    <meta property="og:title" content="{% if page.title %}{{ page.title }}{% else %}Bahmni — Open Source EMR &amp; Hospital System{% endif %}">
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="An easy-to-use EMR and hospital system for low-resource settings. Built on OpenMRS, Odoo, OpenELIS and DICOM/PACS.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+    <link rel="icon" type="image/png" href="{{ '/assets/img/bahmni-logo.png' | relative_url }}">
   </head>
-    <body>
-        {% include menu.html %}
-        <div class="wrapper">
-            {{ content }}
-            {% include footer.html %}
-        </div>
-        <script src="/javascripts/main.js"></script>
+  <body>
+    <div class="ann">
+      <div class="wrap">
+        <span class="dot"></span>
+        <span>
+          Our community newsletter is out —
+          <a href="https://medium.com/bahmni-blog" rel="noopener">read it online</a>, or
+          <a href="{{ '/contact-us/' | relative_url }}">sign up for updates</a>.
+        </span>
+      </div>
+    </div>
+
+    {% include menu.html %}
+
+    {% if page.layout_home %}
+      <main>{{ content }}</main>
+    {% else %}
+      <main><div class="page-body wrap">{{ content }}</div></main>
+    {% endif %}
+
+    {% include footer.html %}
   </body>
 </html>
